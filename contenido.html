@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <title>Simulador II: Contenido Temático Central</title>
+  </head>
+
+  <body class="bg-light">
+    <header class="bg-dark text-white pt-4 pb-2 shadow-sm">
+      <div
+        class="container text-center text-lg-start d-lg-flex justify-content-between align-items-center"
+      >
+        <div>
+          <h1 class="h3 mb-1">¿Cómo funciona la Web?</h1>
+          <p class="text-white-50 small mb-3 mb-lg-0">
+            Un viaje desde la URL hasta tu pantalla
+          </p>
+        </div>
+       
+      </div>
+       <nav
+        class="navbar navbar-expand-lg navbar-dark bg-dark mt-2 border-top border-secondary"
+        aria-label="Navegación principal"
+      >
+        <div class="container">
+          <button
+            class="navbar-toggler w-100"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuPrincipal"
+            aria-controls="menuPrincipal"
+            aria-expanded="false"
+            aria-label="Desplegar menú"
+          >
+            <span class="navbar-toggler-icon"></span>
+            <span class="ms-2">Menú del Simulador</span>
+          </button>
+          <div
+            class="collapse navbar-collapse "
+            id="menuPrincipal"
+          >
+            <ul class="navbar-nav col-lg-6 text-center mt-2 mt-lg-0">
+          <li class="nav-item">
+    <a class="nav-link text-white" href="index.html">
+        Inicio
+    </a>
+</li>
+
+<li class="nav-item">
+    <a class="nav-link active bg-primary text-white rounded" href="contenido.html">
+        <strong>Contenido Principal</strong>
+    </a>
+</li>
+
+<li class="nav-item">
+    <a class="nav-link text-white" href="recursos.html">
+        Recursos y Contacto
+    </a>
+</li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container my-5">
+      <div
+        class="alert alert-primary alert-dismissible fade show shadow-sm"
+        role="alert"
+      >
+        <strong>Secciones Temáticas:</strong> Explora las fases de tránsito de
+        mensajes, lógica de servidor y lectura de código.
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="alert"
+          aria-label="Cerrar"
+        ></button>
+      </div>
+
+      <!-- BLOQUE TEMÁTICO A: LA PETICIÓN HTTP -->
+      <section class="card shadow-sm border-0 mb-4">
+        <div class="card-body p-4">
+          <h2 class="h4 text-primary mb-3">Paso 2: La Solicitud HTTP</h2>
+          <p class="text-secondary lead">
+            El navegador abre una conexión segura y envía un mensaje conocido
+            como <strong>Petición HTTP (HTTP Request)</strong> para indicarle al
+            servidor qué recurso quiere obtener.
+          </p>
+
+          <h3 class="h5 text-dark mt-4 mb-2">Métodos HTTP principales</h3>
+          <div class="row g-3 mb-4">
+            <div class="col-12 col-md-6">
+              <div
+                class="p-3 bg-light rounded border-start border-success border-4"
+              >
+                <span class="badge bg-success mb-1">GET</span>
+                <p class="mb-0 small text-secondary">
+                  Solicita datos o recursos del servidor sin modificarlos (ej.
+                  leer un artículo).
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div
+                class="p-3 bg-light rounded border-start border-warning border-4"
+              >
+                <span class="badge bg-warning text-dark mb-1">POST</span>
+                <p class="mb-0 small text-secondary">
+                  Envía datos al servidor para ser procesados (ej. iniciar
+                  sesión).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-4 align-items-center">
+            <div class="col-12 col-md-6">
+              <ol class="list-group list-group-numbered shadow-sm">
+                <li class="list-group-item">
+                  <strong>Línea de petición:</strong> Verbo, ruta y versión.
+                </li>
+                <li class="list-group-item">
+                  <strong>Encabezados:</strong> Metadatos del cliente.
+                </li>
+                <li class="list-group-item">
+                  <strong>Cuerpo:</strong> Contenido enviado (POST).
+                </li>
+              </ol>
+            </div>
+            <div class="col-12 col-md-6 text-center">
+              <img
+                src="imagenes/peticion-http.png"
+                alt="Diagrama de petición HTTP"
+                class="img-fluid rounded border shadow-sm p-2 bg-white mx-auto d-block"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE TEMÁTICO B: PROCESAMIENTO EN SERVIDOR -->
+      <section class="card shadow-sm border-0 mb-4">
+        <div class="card-body p-4">
+          <h2 class="h4 text-primary mb-3">Paso 3: El Servidor Web</h2>
+          <p class="text-secondary">
+            El servidor web (como Apache, Nginx o Node.js) recibe el mensaje
+            HTTP. Analiza la ruta, verifica los permisos criptográficos y decide
+            qué responder. Si el sitio es dinámico, consulta bases de datos
+            antes de armar la respuesta HTML final.
+          </p>
+          <div class="text-center my-3">
+            <img
+              src="imagenes/flujo-cliente-servidor.png"
+              alt="Gráfico de comunicación"
+              class="img-fluid rounded border bg-white p-2 shadow-sm"
+              style="max-height: 250px"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE TEMÁTICO C: RESPUESTA Y RENDERIZADO -->
+      <section class="card shadow-sm border-0">
+        <div class="card-body p-4">
+          <h2 class="h4 text-primary mb-3">Paso 4: Respuesta y Renderizado</h2>
+          <p class="text-secondary lead">
+            El navegador recibe el código HTML5 descifrado y empieza a leer
+            línea por línea para construir el árbol de elementos visuales (DOM)
+            y pintar el diseño en la pantalla.
+          </p>
+
+          <div class="row g-4 mt-2">
+            <div class="col-12 col-lg-7">
+              <h3 class="h5 text-dark mb-2">Etiquetas Semánticas Usadas</h3>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item px-0 text-secondary">
+                  <code>&lt;header&gt;</code>: Cabecera, títulos o menús de
+                  navegación.
+                </li>
+                <li class="list-group-item px-0 text-secondary">
+                  <code>&lt;main&gt;</code>: Encapsula el contenido central y
+                  único.
+                </li>
+                <li class="list-group-item px-0 text-secondary">
+                  <code>&lt;section&gt;</code>: Divide temáticamente bloques
+                  lógicos.
+                </li>
+              </ul>
+            </div>
+            <div class="col-12 col-lg-5">
+              <pre
+                class="bg-dark p-3 rounded text-info font-monospace small mb-0"
+              ><code>&lt;body&gt;
+  &lt;header&gt;Logotipo&lt;/header&gt;
+  &lt;main&gt;
+    &lt;section&gt;Contenido&lt;/section&gt;
+  &lt;/main&gt;
+&lt;/body&gt;</code></pre>
+            </div>
+          </div>
+
+          <div class="table-responsive mt-4">
+            <table
+              class="table table-striped table-hover align-middle border mb-0"
+            >
+              <thead class="table-dark">
+                <tr>
+                  <th scope="col" style="width: 15%">Fase</th>
+                  <th scope="col">Recurso Leído</th>
+                  <th scope="col">Acción del Navegador</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="fw-bold">1</td>
+                  <td><span class="badge bg-secondary">HTML Base</span></td>
+                  <td>
+                    Descubre la estructura e identifica enlaces a otros
+                    archivos.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">2</td>
+                  <td>
+                    <span class="badge bg-secondary">CSS e Imágenes</span>
+                  </td>
+                  <td>Aplica estilos visuales y posiciona las imágenes.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="d-flex justify-content-between mt-5">
+            <a href="index.html" class="btn btn-outline-secondary px-4"
+              >&larr; Volver al Inicio</a
+            >
+            <a href="recursos.html" class="btn btn-primary px-4 shadow-sm"
+              >Ir a Recursos y Contacto &rarr;</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

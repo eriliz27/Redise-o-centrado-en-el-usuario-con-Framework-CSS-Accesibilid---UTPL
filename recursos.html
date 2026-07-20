@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <title>Simulador II: Recursos y Contacto</title>
+  </head>
+
+  <body class="bg-light">
+    <header class="bg-dark text-white pt-4 pb-2 shadow-sm">
+      <div
+        class="container text-center text-lg-start d-lg-flex justify-content-between align-items-center"
+      >
+        <div>
+          <h1 class="h3 mb-1">¿Cómo funciona la Web?</h1>
+          <p class="text-white-50 small mb-3 mb-lg-0">
+            Un viaje desde la URL hasta tu pantalla
+          </p>
+        </div>
+       
+      </div>
+      <nav
+        class="navbar navbar-expand-lg navbar-dark bg-dark mt-2 border-top border-secondary"
+        aria-label="Navegación principal"
+      >
+        <div class="container">
+          <button
+            class="navbar-toggler w-100"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuPrincipal"
+            aria-controls="menuPrincipal"
+            aria-expanded="false"
+            aria-label="Desplegar menú"
+          >
+            <span class="navbar-toggler-icon"></span>
+            <span class="ms-2">Menú del Simulador</span>
+          </button>
+          <div
+            class="collapse navbar-collapse "
+            id="menuPrincipal"
+          >
+            <ul class="navbar-nav col-lg-6 text-center mt-2 mt-lg-0">
+              <li class="nav-item">
+                <a class="nav-link text-white" href="index.html"> Inicio </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link text-white" href="contenido.html">
+                  Contenido Principal
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a
+                  class="nav-link active bg-primary text-white rounded"
+                  href="recursos.html"
+                >
+                  <strong>Recursos y Contacto</strong>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container my-5">
+      <div
+        class="alert alert-success alert-dismissible fade show shadow-sm"
+        role="alert"
+      >
+        <strong>Laboratorio y Recursos:</strong> Aquí puedes ver los elementos
+        de respuesta integrados y enviar tus comentarios sobre el simulador.
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="alert"
+          aria-label="Cerrar"
+        ></button>
+      </div>
+
+      <!-- ESPACIO DE PRÁCTICA INTEGRADO -->
+      <section class="card shadow-sm border-0 mb-4 bg-white">
+        <div class="card-body p-4">
+          <h2 class="card-title h4 text-success mb-3">
+            Página de Prueba Integrada (Recursos)
+          </h2>
+          <p class="card-text text-secondary lead">
+            Demostración en caliente de cómo conviven los datos que viajan
+            empaquetados dentro de la respuesta HTTP final del servidor:
+          </p>
+
+          <div class="row g-4 mt-2">
+            <!-- Elementos de Imagen y Listas -->
+            <div class="col-12 col-md-6">
+              <div class="p-3 bg-light rounded border mb-3 text-center">
+                <h3 class="h6 text-start text-dark mb-3">
+                  1. Elemento de Imagen (Graficado)
+                </h3>
+                <img
+                  src="imagenes/ejemplo.png"
+                  alt="Imagen de prueba renderizada en el espacio de simulación técnica"
+                  class="img-fluid rounded border bg-white shadow-sm"
+                />
+              </div>
+              <div class="p-3 bg-light rounded border">
+                <h3 class="h6 text-dark mb-3">
+                  2. Elemento de Lista (Datos agrupados)
+                </h3>
+                <ul class="list-group">
+                  <li
+                    class="list-group-item d-flex justify-content-between align-items-center"
+                  >
+                    HTML5 (Estructura semántica)
+                    <span class="badge bg-danger rounded-pill">Estructura</span>
+                  </li>
+                  <li
+                    class="list-group-item d-flex justify-content-between align-items-center"
+                  >
+                    CSS3 (Estilo visual)
+                    <span class="badge bg-primary rounded-pill">Estilo</span>
+                  </li>
+                  <li
+                    class="list-group-item d-flex justify-content-between align-items-center"
+                  >
+                    JavaScript (Interactivo)
+                    <span class="badge bg-warning text-dark rounded-pill"
+                      >Dinamismo</span
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Datos estructurados y Formulario de Contacto -->
+            <div class="col-12 col-md-6">
+              <div class="table-responsive p-3 bg-light rounded border mb-3">
+                <h3 class="h6 text-dark mb-2">
+                  3. Elemento de Tabla (Datos estructurados)
+                </h3>
+                <table
+                  class="table table-striped table-sm border align-middle bg-white mb-0"
+                >
+                  <thead class="table-success">
+                    <tr>
+                      <th>Producto Web</th>
+                      <th>Extensión</th>
+                      <th>Tipo Mime</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="fw-semibold">Documento de texto</td>
+                      <td><code>.html</code></td>
+                      <td class="text-muted small">text/html</td>
+                    </tr>
+                    <tr>
+                      <td class="fw-semibold">Imagen PNG</td>
+                      <td><code>.png</code></td>
+                      <td class="text-muted small">image/png</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- COMPONENTE: FORMULARIO DE CONTACTO / FEEDBACK ACCESIBLE -->
+              <div class="p-3 bg-light rounded border border-success">
+                <h3 class="h6 text-dark mb-2">
+                  4. Formulario de Contacto del Estudiante
+                </h3>
+                <form action="#" method="get">
+                  <fieldset>
+                    <div class="mb-3">
+                      <label
+                        for="nombre"
+                        class="form-label small fw-bold text-secondary mb-1"
+                        >Nombre Completo:</label
+                      >
+                      <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        class="form-control form-control-sm"
+                        placeholder="Ej. Juan Pérez"
+                        required
+                      />
+                    </div>
+                    <div class="mb-3">
+                      <label
+                        for="comentario"
+                        class="form-label small fw-bold text-secondary mb-1"
+                        >¿Qué aprendiste sobre la web?:</label
+                      >
+                      <textarea
+                        id="comentario"
+                        name="comentario"
+                        rows="3"
+                        class="form-control form-control-sm"
+                        placeholder="Escribe aquí tus conclusiones..."
+                        required
+                      ></textarea>
+                    </div>
+                    <div class="text-end">
+                      <button
+                        type="submit"
+                        class="btn btn-success btn-sm px-4 shadow-sm fw-bold"
+                      >
+                        Enviar Comentarios
+                      </button>
+                    </div>
+                  </fieldset>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-5">
+            <img
+              src="imagenes/proceso-renderizado.png"
+              alt="Esquema secuencial de renderizado"
+              class="img-fluid rounded border bg-white p-2 shadow-sm mb-4"
+              style="max-height: 250px"
+            />
+          </div>
+
+          <div class="mt-4">
+            <a href="contenido.html" class="btn btn-outline-secondary px-4"
+              >&larr; Volver al Contenido</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="bg-dark text-white-50 text-center py-4 mt-5 border-top border-secondary"
+    >
+      <p class="mb-0 small">
+        &copy; 2026 Simulador Erika Puetate - El Funcionamiento de la Web.
+        Diseñado bajo estándares WCAG.
+      </p>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
